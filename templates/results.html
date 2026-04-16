@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+
+<h1>Search Result</h1>
+
+{% if data %}
+    <h2>{{ disease }}</h2>
+    <p><b>Description:</b> {{ data.description }}</p>
+    <p><b>Symptoms:</b> {{ data.symptoms }}</p>
+    <p><b>Treatment:</b> {{ data.treatment }}</p>
+{% else %}
+    <p>Disease not found.</p>
+{% endif %}
+
+<a href="/">Go Back</a>
+
+</body>
+</html>
